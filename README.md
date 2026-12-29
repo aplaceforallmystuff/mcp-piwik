@@ -26,8 +26,9 @@ MCP server for Piwik PRO analytics - query your website analytics data directly 
 
 ### Prerequisites
 
-1. A Piwik PRO account
-2. API credentials from [Piwik PRO](https://help.piwik.pro/support/collecting-data/create-api-credentials/)
+1. Node.js 22.12.0 or later
+2. A Piwik PRO account
+3. API credentials from [Piwik PRO](https://help.piwik.pro/support/collecting-data/create-api-credentials/)
 
 ### Setup
 
